@@ -1,0 +1,1 @@
+* Transformer network for transforming the input features into an "event graph" where the nodes encode the time, position and energy of each energy loss (essentially a 1D vector with variable length - interpreting this as a graph might be useful, since for GNNs the nodes are the sample dimension). Can be coupled with a VAE that learns the reponse of energy losses.
